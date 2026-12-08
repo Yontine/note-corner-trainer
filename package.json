@@ -1,0 +1,14 @@
+{
+  "name": "note-corner-trainer",
+  "version": "1.0.0",
+  "private": true,
+  "description": "一个轻量的 Windows 无边框识谱悬浮窗。放在屏幕角落，利用零碎时间练习单音符识读。",
+  "scripts": {
+    "generate": "node scripts/generate-scores.mjs",
+    "test": "powershell -NoProfile -STA -ExecutionPolicy Bypass -File scripts/validate-scores.ps1"
+  },
+  "devDependencies": {
+    "jsdom": "25.0.1",
+    "vexflow": "4.2.3"
+  }
+}
